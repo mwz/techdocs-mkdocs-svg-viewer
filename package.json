@@ -114,9 +114,9 @@
     }
   },
   "devDependencies": {
-    "@backstage/core-plugin-api": "1.12.11",
+    "@backstage/core-plugin-api": "1.13.0",
     "@backstage/frontend-plugin-api": "0.18.2",
-    "@backstage/plugin-techdocs-react": "1.4.0",
+    "@backstage/plugin-techdocs-react": "1.5.0",
     "@playwright/test": "1.61.1",
     "@techdocs/cli": "^1.13.0",
     "@types/node": "^24.0.0",
